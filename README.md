@@ -1,14 +1,14 @@
-# Kinetic Tokenization Platform
+# Bodywork Tokenization Platform
 
 **"Intelligence begins with Ethical Motion"**
 
 🔥 **Live Demo**: https://mian2710.github.io/Tokenization/tokenization/
 
-A blockchain-based tokenization platform for motion data that transforms human movement into ethical, traceable digital assets with embedded provenance, consent tracking, and royalty distribution.
+An open-source blockchain-based tokenization platform for motion data that transforms human movement into ethical, traceable digital assets with embedded provenance, consent tracking, and royalty distribution.
 
 ## 🎯 Overview
 
-Kinetic addresses the critical need for ethical motion data management through blockchain tokenization. Our platform ensures that performers retain authorship and share in the value their motion generates across gaming, robotics, film, and healthcare industries.
+Bodywork addresses the critical need for ethical motion data management through blockchain tokenization. Our platform ensures that performers retain authorship and share in the value their motion generates across gaming, robotics, film, and healthcare industries.
 
 ## 🔗 Core Tokenization Features
 
@@ -52,7 +52,7 @@ Experience our motion data tokenization pipeline through a live demonstration at
 
 ```
 kinetic/
-├── Kinethics-main/           # Hugo-based tokenization platform website
+├── Bodywork-main/            # Hugo-based tokenization platform website
 │   ├── content/
 │   │   ├── tokenization.md  # Interactive tokenization interface
 │   │   ├── Research.md      # Blockchain research details
@@ -86,7 +86,7 @@ kinetic/
 ### Setup Tokenization Platform
 ```bash
 git clone <repository-url>
-cd kinetic/Kinethics-main
+cd kinetic/Bodywork-main
 
 # Install dependencies
 npm install
@@ -165,13 +165,14 @@ Apache License 2.0 - Committed to open-source tokenization standards for ethical
 
 ## 🔗 Tokenization Resources
 
-- **Live Demo**: https://kinethic.ai/tokenization/
+- **Live Demo**: https://mian2710.github.io/Tokenization/tokenization/
 - **Research Papers**: Available in `/Research/` section
 - **Technical Docs**: Blockchain implementation details
 - **API Documentation**: Smart contract interfaces
+- **Terra-Performing Project**: https://www.uniarts.fi/en/projects/terra-performing/
 
 ---
 
-**Kinetic Tokenization Platform** - Building the future of ethical motion data through blockchain technology.
+**Bodywork Tokenization Platform** - An open-source project building the future of ethical motion data through blockchain technology.
 
-*Experience our tokenization pipeline at [kinethic.ai/tokenization](https://kinethic.ai/tokenization/)*
+*Experience our tokenization pipeline at [https://mian2710.github.io/Tokenization/tokenization/](https://mian2710.github.io/Tokenization/tokenization/)*
